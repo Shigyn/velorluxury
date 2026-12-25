@@ -40,3 +40,6 @@ p{max-width:56ch}h1+p,h2+p{margin-top:20px}img,svg{display:block}img{width:100%;
 @media(max-width:620px){.arrets button i{display:none}.compo form{grid-template-columns:1fr}.marque{font-size:21px}.marque svg{width:44px}}
 .arrets i{font-style:normal}
 @media(prefers-reduced-motion:no-preference){.rangs b,.btn{transition:color .2s,background .2s}}
+.embleme,.mot{display:block;flex:none;background:linear-gradient(115deg,#6d4f22,#a8823f 55%,#6d4f22);-webkit-mask:url(img/embleme.webp) center/contain no-repeat;mask:url(img/embleme.webp) center/contain no-repeat}.embleme{width:56px;height:54px}.mot{width:118px;height:21px;-webkit-mask-image:url(img/velor.webp);mask-image:url(img/velor.webp)}.pied .embleme,.pied .mot{background:var(--orclair)}.marque small{margin-top:5px;letter-spacing:.27em}
+.pied b{font:400 24px/1.4 Marcellus,serif;color:#fff}.rolls img{object-position:50% 78%}.escorte img{object-position:50% 12%}[hidden]{display:none!important}
+.une .ph img{position:absolute;inset:0}.jour>img:nth-of-type(2){object-position:50% 100%}
